@@ -1,0 +1,6 @@
+# Tested environment: Python 3.11 (Linux x86_64)
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.9.1
+torch==2.15.0
